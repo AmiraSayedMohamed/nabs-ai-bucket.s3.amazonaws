@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Team collaboration illustration</title>
+  <desc id="desc">A blue and white collaboration scene with grouped people icons.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5faff" />
+      <stop offset="100%" stop-color="#dcecff" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="36" fill="url(#bg2)" />
+  <rect x="126" y="128" width="648" height="364" rx="32" fill="#ffffff" stroke="#c8deef" />
+  <circle cx="296" cy="270" r="58" fill="#165d9c" />
+  <circle cx="296" cy="252" r="26" fill="#ffffff" />
+  <path d="M248 334 Q296 296 344 334" fill="#ffffff" />
+  <circle cx="450" cy="244" r="58" fill="#4fa3ff" />
+  <circle cx="450" cy="226" r="26" fill="#ffffff" />
+  <path d="M402 308 Q450 270 498 308" fill="#ffffff" />
+  <circle cx="604" cy="282" r="58" fill="#a7d7ff" />
+  <circle cx="604" cy="264" r="26" fill="#ffffff" />
+  <path d="M556 346 Q604 308 652 346" fill="#ffffff" />
+  <path d="M296 418 C342 388, 384 390, 450 358 C516 326, 556 328, 604 350" fill="none" stroke="#165d9c" stroke-width="14" stroke-linecap="round" />
+  <circle cx="192" cy="186" r="16" fill="#edf6ff" />
+  <circle cx="708" cy="430" r="18" fill="#edf6ff" />
+  <rect x="176" y="424" width="548" height="28" rx="14" fill="#eef6ff" />
+</svg>

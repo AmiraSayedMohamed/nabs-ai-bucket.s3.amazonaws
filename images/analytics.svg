@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Analytics dashboard illustration</title>
+  <desc id="desc">Blue analytics cards with charts and data indicators.</desc>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#165d9c" />
+      <stop offset="100%" stop-color="#4fa3ff" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="36" fill="#eef6ff" />
+  <rect x="72" y="72" width="756" height="476" rx="32" fill="#ffffff" stroke="#c9dff1" />
+  <rect x="116" y="120" width="184" height="104" rx="24" fill="#edf6ff" />
+  <rect x="332" y="120" width="184" height="104" rx="24" fill="#edf6ff" />
+  <rect x="548" y="120" width="184" height="104" rx="24" fill="#edf6ff" />
+  <rect x="116" y="248" width="616" height="238" rx="28" fill="#f8fbff" stroke="#d7e7f4" />
+  <rect x="150" y="284" width="124" height="18" rx="9" fill="#d7e9fb" />
+  <path d="M160 420 L224 356 L288 382 L352 312 L416 338 L480 268 L544 304 L608 250 L672 284" fill="none" stroke="url(#g1)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="160" cy="420" r="10" fill="#165d9c" />
+  <circle cx="224" cy="356" r="10" fill="#165d9c" />
+  <circle cx="288" cy="382" r="10" fill="#165d9c" />
+  <circle cx="352" cy="312" r="10" fill="#165d9c" />
+  <circle cx="416" cy="338" r="10" fill="#165d9c" />
+  <circle cx="480" cy="268" r="10" fill="#165d9c" />
+  <circle cx="544" cy="304" r="10" fill="#165d9c" />
+  <circle cx="608" cy="250" r="10" fill="#165d9c" />
+  <circle cx="672" cy="284" r="10" fill="#165d9c" />
+  <rect x="744" y="248" width="52" height="170" rx="18" fill="#165d9c" opacity="0.9" />
+  <rect x="744" y="304" width="52" height="114" rx="18" fill="#4fa3ff" />
+</svg>
